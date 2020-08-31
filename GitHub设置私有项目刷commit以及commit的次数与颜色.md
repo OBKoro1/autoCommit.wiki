@@ -1,7 +1,8 @@
 ## Git相关
 
 #### 创建项目
-> 可以使用公开项目但更推荐创建一个私有项目
+
+使用插件前最好先创建一个项目,推荐创建一个私有项目，反正现在github创建私有项目也是免费的。
 
 **私有项目的优势**: 
 
@@ -15,13 +16,13 @@
 
 ![](https://github.com/OBKoro1/autoCommit/blob/master/images/privateSetting.png?raw=true)
 
+#### clone项目 
+
+下载项目到本地。
+
 #### 确保能够正常提交
 
-1. clone github项目到本地。
-
-2. 确保能够正常提交。
-
-    先进行一次提交确保能够正常提交，防止因为merge/release等问题导致提交失败。
+先进行一次提交确保能够正常提交，防止因为merge/release等问题导致提交失败。
 
 #### **需要提交到`master`分支上**
 
