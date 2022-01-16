@@ -6,8 +6,8 @@
 <a href="https://github.com/OBKoro1/autoCommit/wiki/%E9%85%8D%E7%BD%AE%E5%8F%8A%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E">
     <img alt="wiki文档详细" src="https://img.shields.io/badge/wiki文档-齐全详细-blue">
 </a>
-<img alt="持续维护" src="https://img.shields.io/badge/2020年开源-持续维护-blue">
 <a href="https://github.com/OBKoro1/autoCommit/releases">
+    <img alt="持续维护" src="https://img.shields.io/badge/2020年开源-持续维护-blue">
     <img alt="cicd" src="https://img.shields.io/badge/版本打包-release-blue">
 </a>
 <a href="https://github.com/OBKoro1/autoCommit/blob/master/LICENSE">
@@ -90,8 +90,10 @@
 
 #### [koroFileHeader](https://github.com/OBKoro1/koro1FileHeader)
 
-1. 它是用于生成文件头部注释以及函数注释的，帮助我们养成良好的编码习惯，规范整个团队风格。
-2. 插件从18年5月维护至今, 2.7K+ Star，插件支持所有主流语言,功能强大，灵活方便，文档齐全，食用简单！
+1. 它是用于一键生成文件头部注释并自动更新最后编辑人和编辑时间、函数注释自动生成和参数提取。
+2. 插件支持所有主流语言,功能强大，配置灵活方便，文档齐全，食用简单！
+3. 插件从2018年5月维护至今, 3K+ Star，关闭issue 300+
+4. 目前拥有250K+的用户，VSCode图表统计日安装用户100多-400多人，帮助用户养成良好的编码习惯，规范整个团队风格。
 
 ![头部注释](https://raw.githubusercontent.com/OBKoro1/koro1FileHeader/master/images/example.gif)
 
@@ -101,7 +103,17 @@
 
 chrome插件**通过强制的手段禁止大家浪费时间摸鱼**，在上班/学习期间下意识的打开摸鱼网站, 自动检测摸鱼网站, 提示激励信息后, 关闭摸鱼网站。
 
-![](https://github.com/OBKoro1/stop-mess-around/raw/dev/static/start.gif?raw=true)
+![](https://github.com/OBKoro1/stop-mess-around/blob/dev/static/example/run-introduction.gif?raw=true)
+
+### [web-basics](https://github.com/OBKoro1/web-basics)
+
+收集和整理了一个大厂前端需要掌握能力的仓库。
+
+其中分为JS基础能力，大厂场景题、大厂面试真题。
+
+希望能够帮助大家提升自己的能力，在面试的时候能够游刃有余，轻松拿到高薪offer。
+
+![大厂前端需要掌握的能力](https://github.com/OBKoro1/web-basics/blob/main/static/web-basic-example.gif?raw=true)
 
 ### License
 
